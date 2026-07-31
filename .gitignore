@@ -1,0 +1,46 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+.env
+.env.*
+!.env.example
+.deploy-ingest.json
+deploy-ingest-args.json
+deploy-ai-search-args.json
+pharmacy-benefits.sql
+pharmacy-cautions.sql
+pharmacy-profiles.sql
+pharmacy-extras-combined.sql
+mcp-migration-query.txt
+# Local seeding / MCP automation artifacts (not needed in repo)
+scripts/*
+!scripts/build-catalog-seed.mjs
+!scripts/fetch-x-peptides.mjs
+!scripts/seed-profiles.mjs
+!scripts/seed-pharmacy-supplements.mjs
+!scripts/apply-pharmacy-extras.mjs
+!scripts/apply-seed-batches.mjs
+!scripts/split-profile-seed.mjs
+!scripts/emit-batch-sql.mjs
+!scripts/dev-ai-search-plugin.ts
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
